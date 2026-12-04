@@ -1,4 +1,4 @@
-# impyar-tablet
+# yazd-tablet
 
 Android app for the clinic tablets and phones: a thin **WebView** shell around the implant treatment-plan website.
 Package `ir.yazd.implantplan`, minSdk 21, targetSdk 34, Java, no third-party libraries.
@@ -14,7 +14,7 @@ from its own text (`.github/workflows/android.yml`) over `android/` and builds t
 change the APK** (today the two match except `app/build.gradle`, whose versionCode/versionName come from the run; the launcher
 icons are made from `icon-512.png` during the build). It builds `assembleRelease`, commits `dist/implant-plan.apk` and publishes a release.
 Signing uses a **new random debug key on every run**, so every new APK needs the installed app removed first.
-Making `android/` the real source and a permanent signing key are planned, not done: see impyar-backend `docs/PLAN-devops.md`.
+Making `android/` the real source and a permanent signing key are planned, not done: see yazd-backend `docs/PLAN-devops.md`.
 
 `dist/implant-plan.apk` (app 2.0) is what the next release built from the repos will serve at `/implant-plan.apk`.
 The live site still serves app 1.0 (from the old patch release m61a) until then.
